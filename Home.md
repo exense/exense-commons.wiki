@@ -1,1 +1,3 @@
-Welcome to the exense-commons wiki!
+# Home
+
+[All pages](/pages)
