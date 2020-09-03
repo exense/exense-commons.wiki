@@ -1,3 +1,1 @@
-# Home
-
-[All pages](/pages)
+[Docs](/Developer-Docs)
