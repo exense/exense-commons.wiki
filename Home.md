@@ -1,1 +1,1 @@
-[Docs](/Developer-Docs)
+[Docs](https://github.com/exense/exense-commons/wiki/Developer-Docs)
