@@ -1,7 +1,9 @@
 ##### Table of Contents  
-1. [Project status](https://github.com/exense/exense-commons/wiki/Project-Status)  
-2. [Server Model](https://github.com/exense/exense-commons/wiki/Developer-Docs#exense-server-model)  
-3. [AbstractStandardServer](https://github.com/exense/exense-commons/wiki/Developer-Docs#abstractstandardserver-usage--features)
+[Project status](https://github.com/exense/exense-commons/wiki/Project-Status)  
+
+[Developer Docs](https://github.com/exense/exense-commons/wiki/Developer-Docs)  
+1. [Server Model](https://github.com/exense/exense-commons/wiki/Developer-Docs#exense-server-model)  
+2. [AbstractStandardServer](https://github.com/exense/exense-commons/wiki/Developer-Docs#abstractstandardserver-usage--features)
    * [Starting the server](https://github.com/exense/exense-commons/wiki/Developer-Docs#starting-the-server)
    * [Authentication](https://github.com/exense/exense-commons/wiki/Developer-Docs#authentication)
    * [Database](https://github.com/exense/exense-commons/wiki/Developer-Docs#database)
